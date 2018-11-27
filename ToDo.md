@@ -1,0 +1,3 @@
+  - [ ] sqlite storage backend
+  - [ ] deduplicate and compress index
+  - [ ] fuzz tests
